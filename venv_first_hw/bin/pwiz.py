@@ -1,4 +1,4 @@
-#!/Users/sergey/Desktop/ML otus/HW_OTUS/first hw/venv_first_hw/bin/python3.11
+#!/Users/sergey/Desktop/ML otus/HW_OTUS/first_hw/venv_first_hw/bin/python3.11
 
 import datetime
 import os

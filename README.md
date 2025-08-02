@@ -31,7 +31,7 @@ The project demonstrates:
 ### Setup and Run
 1. Navigate to project directory:
    ```bash
-   cd "first hw"
+   cd first_hw
    ```
 
 2. Activate virtual environment:
@@ -74,7 +74,7 @@ Example interaction:
 ## 🗂️ Project Structure
 
 ```
-first hw/
+first_hw/
 ├── main.py              # Main entry point
 ├── data_loader.py       # Data download functionality
 ├── plotter.py          # Chart creation with technical indicators

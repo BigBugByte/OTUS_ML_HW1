@@ -75,7 +75,7 @@ Example interaction:
 ## 🗂️ Project Structure
 
 ```
-first hw/
+first_hw/
 ├── main.py              # Main entry point
 ├── data_loader.py       # Data download functionality
 ├── plotter.py          # Chart creation with technical indicators
